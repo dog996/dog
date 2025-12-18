@@ -1,0 +1,41 @@
+<!-- 首页核心结构示例 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest - 极简图书推荐</title>
+  <link rel="stylesheet" href="styles.css"> <!-- 外部CSS -->
+</head>
+<body>
+  <header> <!-- 语义化头部 -->
+    <h1>BookNest</h1>
+    <nav> <!-- 导航栏 -->
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="books.html">图书列表</a></li>
+        <li><a href="collection.html">我的收藏</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main> <!-- 主要内容区 -->
+    <section class="featured-books"> <!-- 热门推荐区块 -->
+      <h2>本周热门</h2>
+      <div class="book-grid"> <!-- Flexbox布局容器 -->
+        <!-- 图书卡片（动态渲染） -->
+        <div class="book-card" data-id="1">
+          <img src="images/book1.jpg" alt="《原子习惯》- 詹姆斯·克利尔" /> <!-- alt标签保障无障碍 -->
+          <h3>原子习惯</h3>
+          <p>作者：詹姆斯·克利尔</p>
+          <button class="collect-btn">收藏</button>
+        </div>
+        <!-- 更多图书卡片... -->
+      </div>
+    </section>
+  </main>
+  <footer> <!-- 页脚 -->
+    <p>© 2024 BookNest 极简图书推荐平台</p>
+  </footer>
+  <script src="script.js"></script> <!-- 原生JavaScript -->
+</body>
+</html>
